@@ -2,4 +2,4 @@
 * Cache des produits
 * Filtres flexibles
 * Cart -> lib?
-* 
+* Issue with the locales, find a way to make it streamlined. Utilisation de l'interface IsPage. Certaines routes ne sont pas des pages...
